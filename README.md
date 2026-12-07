@@ -1,26 +1,72 @@
-<h1 align="center">Welcome to my Github profile!</h1>
+<h1 align="center">Álvaro Arriola</h1>
 
-## About Me :
+<p align="center">
+  Technology × Public Speaking × Business<br>
+  Madrid, Spain
+</p>
 
-- 🎓 Currently studying Mathematical Engineering and AI at [ICAI](https://www.comillas.edu/en/degrees/bachelors-degree-in-engineering-mathematics-and-artificial-intelligence/)
-- 💬 Trilingual: Spanish, English, German
-- 📢 Debate club member
-- ⚽ Football, tennis and F1 enthusiast
+<p align="center">
+  <a href="https://www.linkedin.com/in/alvaro-arriola-hernan/">LinkedIn</a> · <a href="mailto:alvaro.arriola.hernan@gmail.com">Email</a>
+</p>
 
-## Connect with me ☕ :
-<br>
+---
 
-[![@AlvaroArriola](https://img.icons8.com/fluency/48/000000/linkedin.png)](https://www.linkedin.com/in/alvaro-arriola-hernan/) [![@alvaro.arriola.hernan@gmail.com](https://img.icons8.com/fluency/48/000000/apple-mail.png "@alvaro.arriola.hernan@gmail.com")](mailto:alvaro.arriola.hernan@gmail.com)
+## 👋 Hi, I'm Álvaro
 
-<br>
+I'm a Mathematical Engineering & AI student at [ICAI](https://www.comillas.edu/en/degrees/bachelors-degree-in-engineering-mathematics-and-artificial-intelligence/), based in Madrid. A hybrid profile: a strong technical foundation, complemented by public speaking and a business mindset.
 
-## What I am Good at 🧑‍💻 :
+<table>
+<tr>
+<td width="33%" valign="top">
 
-<br>
+### 🧠 Technical core
+Math, AI and software engineering.
 
-<a href="https://github.com/AlvaroArriola"><img alt="Python" src="https://img.shields.io/badge/Python%20-%2314354C.svg?logo=python&logoColor=white"></a>
-<a href="https://github.com/Bouaskaoun"><img alt="NumPy" src="https://img.shields.io/badge/Numpy%20-%23013243.svg?logo=numpy&logoColor=white"></a>
-<a href="https://github.com/Bouaskaoun"><img alt="Pandas" src="https://img.shields.io/badge/Pandas%20-%23150458.svg?logo=pandas&logoColor=white"></a>
+</td>
+<td width="33%" valign="top">
 
+### 🎤 Public speaking
+University debate team.<br>EY Voice 2026.
 
+</td>
+<td width="33%" valign="top">
 
+### 💼 Business
+Consulting experience and product mindset.
+
+</td>
+</tr>
+</table>
+
+## 🏢 Right now
+
+- Engineering Advisory Intern at **Accenture**: AI, vector databases and digital twins
+- Third year at **ICAI**: Deep Learning, Computer Vision, NLP and Autonomous Robots
+- Debate team and class representative
+
+## 🛠️ Skills
+
+<table>
+<tr>
+<td width="33%" valign="top">
+
+**Programming & data**<br>
+`Python` `C#` `R` `SQL` `Bash` `MongoDB` `Neo4j`
+
+</td>
+<td width="33%" valign="top">
+
+**AI**<br>
+`scikit-learn` `OpenCV` `Hugging Face` `MCPs`
+
+</td>
+<td width="33%" valign="top">
+
+**Analysis**<br>
+`Power BI` `Tableau` `Excel` `LaTeX`
+
+</td>
+</tr>
+</table>
+
+🇪🇸 Spanish (native) · 🇬🇧 English (C1) · 🇩🇪 German (C1)
